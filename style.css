@@ -1,0 +1,128 @@
+/*Styles for the grocerylist, plain vanilla css no external frameworks*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 20px;
+    color: #152744;
+    font-weight: 400px;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px;
+    background: linear-gradient(180deg,#367591,#152744);
+}
+.shopping-list{
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+
+}
+.Theform{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:#9dfdc7;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+
+}
+.addBtn{
+    border: none;
+    outline: none;
+    padding: 20px 50px;
+    background: #61d2b4;;
+    cursor: pointer;
+    border-radius: 40px;
+}
+ul li{
+    list-style: none;
+    font-size: 20px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-image: url(images/dry-clean.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+
+ul li.checked{
+    color: grey;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url(images/check.png);
+}
+ul li span{
+    position: absolute;
+    right: 8px;
+    top: 12px;
+    width: 30px;
+    height: 30px;
+    background-image: url(images/remove.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+}
+ul li span:hover{
+    background-color: #367591;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.Btn{
+    border: none;
+    outline: none;
+    padding: 5px 10px;
+    background: #9dfdc7;;
+    cursor: pointer;
+    border-radius: 40px;
+}
+/* Add breakpoint to make better UI on smaller screens*/
+@media (max-width:800px){
+    .shopping-list{max-width:95%;margin:60px auto 20px;padding:30px 20px 50px}
+    .heading{font-size:24px}
+    .Theform{flex-direction:column;align-items:stretch;gap:10px;padding:10px}
+    .input{padding:8px}
+    /* Keep the filter buttons in a neat row and resize them */
+    .row{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding-left:0;flex-wrap:wrap;width:100%;}
+    .row .Btn{padding:6px 10px;font-size:14px;min-width:56px;border-radius:20px;margin:0;}
+    ul li{font-size:18px;padding:10px 8px 10px 44px}
+    ul li::before{height:26px;width:26px;top:10px;left:8px}
+    ul li span{top:8px;width:26px;height:26px}
+}

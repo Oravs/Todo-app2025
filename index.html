@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="shopping-list">
+        <h2 class="heading">Shopping list 2025</h2>
+        <form class="Theform" id="theForm">
+          <input
+            type="text"
+            id="add-input"
+            class="input"
+            placeholder="Add new items"
+          />
+          <button onclick="addItem()" class="addBtn">Add</button>
+        </form>
+        <div class="row">
+          <p id="count">Total: 0</p>
+          <button class="Btn" onclick="showAll()">All</button
+          ><button class="Btn" onclick="showUnclicked()">Unfinished</button
+          ><button class="Btn" onclick="showClicked()">Completed</button>
+          <button class="Btn" onclick="clearAll()">Clear all</button>
+        </div>
+        <ul id="itemList">
+          <!-- the list items go here -->
+        </ul>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
