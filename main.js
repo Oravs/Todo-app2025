@@ -8,7 +8,6 @@ function addItem(){
         document.getElementById("theForm").style.border = '3px solid red';
         alert("Write something!");
     } else {
-        inputBox.style.border = '';
         //create and append the li element with input value
         let li=document.createElement("li");
         li.textContent = inputBox.value;
